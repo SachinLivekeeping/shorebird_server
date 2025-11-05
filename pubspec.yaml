@@ -1,0 +1,19 @@
+name: shorebird_self_host_server
+description: Minimal Shelf server implementing Shorebird code push endpoints for self-hosting (stable).
+version: 0.1.0
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+
+dependencies:
+  shelf: ^1.5.0
+  shelf_router: ^1.1.2
+  path: ^1.8.0
+  uuid: ^3.0.7
+  mime: ^1.0.2
+  postgres: ^2.5.3
+  aws_s3_client: ^2.3.0
+
+dev_dependencies:
+  test: ^1.25.0
+  http: ^0.13.6
+  shelf_test_handler: ^0.2.0
